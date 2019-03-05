@@ -30,3 +30,7 @@ function run() {
 };
 ```
 The plugin executor, once it has passed all permission checks, will try to execute this function. it accepts no arguments and is passed none to begin with. The "with (imports)" statement is required to be able to access any other java classes in the bot.
+# Plugin API extensions docs
+the plugin api includes many functions for ease of programming them without having JDA get in the way of everything.
+## sendMessage(string)
+This is a much easier way to send messages instead of doing it the weird JDA way. Also handles queueing for you!
