@@ -30,10 +30,23 @@ function run() {
 };
 ```
 The plugin executor, once it has passed all permission checks, will try to execute this function. it accepts no arguments and is passed none to begin with. The "with (imports)" statement is required to be able to access any other java classes in the bot.
+# plugin API: Provided objects
+upon running a plugin via the standard API, every plugin gets the same set of 4 objects it can use at runtime for various things.
+## event
+the CommandEvent of the command that was run. This is the interface for most of the low level JDA stuff, but directly using it is rather hard if you don't know how JDA works.
+## guild
+a Guild object of the guild the command was run in.
+## channel
+a TextChannel object, can be used to send messages to.
+## message
+a Message object, it points to the message containing the command text. It allows you to get any message attachments from said message
 # Plugin API extensions docs
 the plugin api includes many functions for ease of programming them without having JDA get in the way of everything.
-## sendMessage(string)
+## sendMessage(String)
 This is a much easier way to send messages instead of doing it the weird JDA way. Also handles queueing for you!
-##
+## getArray(Message)
+This is used to get a uint8array of bytes of the message's attachment.
+## sendFile(Uint8array, String, CommandEvent)
+this is used to send a file to the discord channel the command was run in. the String argument is required for a filename for the uploaded file.
 # External Packages
 The plugin API has very bare bones support for nodejs packages. They will most likely work if they dont rely on node too much. Simple place the folders for your plugins into the "node" folder in the plugins folder and you should be able to just use require('name') to load them
