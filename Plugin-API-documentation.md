@@ -34,5 +34,6 @@ The plugin executor, once it has passed all permission checks, will try to execu
 the plugin api includes many functions for ease of programming them without having JDA get in the way of everything.
 ## sendMessage(string)
 This is a much easier way to send messages instead of doing it the weird JDA way. Also handles queueing for you!
+##
 # External Packages
 The plugin API has very bare bones support for nodejs packages. They will most likely work if they dont rely on node too much. Simple place the folders for your plugins into the "node" folder in the plugins folder and you should be able to just use require('name') to load them
