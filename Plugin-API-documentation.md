@@ -5,6 +5,8 @@ Before you begin, please stop and get a basic grasp of how javascript works. All
 ```js
 var ownerCmd = false;
 var adminCmd = false;
+var name = "myplugin";
+var help = "my amazing plugin!";
 
 function run() {
 	with (imports){
@@ -21,6 +23,10 @@ The following segments will go into more details about what is required out of e
 Setting this to true will make the plugin require the user to be a bot owner before he can execute the plugin.
 ## var adminCmd (true/false)
 Setting this to true will require the user to be a bot admin before the plugin can be executed.
+## var name (String)
+The string you set here will be used if someone tried to register the plugin as a command. Make sure it doesn't conflict with any of the other command names already in use within the bot!
+## var help (String)
+This is used as the command's help text when registered as a command. not very interesting but still nice to have
 ## Main function
 ```js
 function run() {
