@@ -54,5 +54,7 @@ This is a much easier way to send messages instead of doing it the weird JDA way
 This is used to get a uint8array of bytes of the message's attachment.
 ## sendFile(Uint8array, String, CommandEvent)
 this is used to send a file to the discord channel the command was run in. the String argument is required for a filename for the uploaded file.
+## getId()
+Returns the id of the author who sent the message
 # External Packages
 The plugin API has very bare bones support for nodejs packages. They will most likely work if they dont rely on node too much. Simple place the folders for your plugins into the "node" folder in the plugins folder and you should be able to just use require('name') to load them
