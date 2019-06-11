@@ -58,5 +58,7 @@ this is used to send a file to the discord channel the command was run in. the S
 Returns the id of the author who sent the message as a string
 ## hasAccount(String)
 checks if the user id in the provided string has a account or not, and if they don't, makes them one. Returns a boolean
+## loadAccount(String)
+returns an integer containing the current  amount of money a user has stored away
 # External Packages
-The plugin API has very bare bones support for nodejs packages. They will most likely work if they dont rely on node too much. Simple place the folders for your plugins into the "node" folder in the plugins folder and you should be able to just use require('name') to load them
+The plugin API has very bare bones support for nodejs packages. They will most likely work if they dont rely on node too much. Simply place the folders for your plugins into the "node" folder in the plugins folder and you should be able to just use require('name') to load them
